@@ -78,16 +78,16 @@ Booth UX is a product constraint: every extra tutorial line costs a walk-away. T
 Optional GRID-flavored seasonal skins, networked venue leaderboards, and a Rider/.NET port path if Cloud9 wants a packaged kiosk build.
 
 ### Try it out / Demo links (fill after publish)
-- **Live demo:** `https://<github-pages-or-static-host>/`  *(or itch.io static)*
-- **GitHub repo:** `https://github.com/<user>/cloud9-orbit-rush`  *(public + MIT license visible)*
+- **Live demo:** https://gentle-hui-grok.github.io/cloud9-orbit-rush/
+- **GitHub repo:** https://github.com/gentle-hui-grok/cloud9-orbit-rush  *(public + MIT license visible)*
 - **Demo video (YouTube, < 3 min):** https://youtu.be/RqiOmsqPG-c
-- **AI workflow story URL:** repo file `AI_SHOWCASE.md` (raw or GitHub blob URL)
+- **AI workflow story URL:** https://github.com/gentle-hui-grok/cloud9-orbit-rush/blob/main/AI_SHOWCASE.md
 
 ### Testing instructions for judges
 ```
 Browser demo: open the live link — no login.
 From source:
-  git clone <repo>
+  git clone https://github.com/gentle-hui-grok/cloud9-orbit-rush.git
   cd cloud9-orbit-rush
   npm install
   npm run dev

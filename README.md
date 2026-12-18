@@ -20,6 +20,12 @@ Cloud9 booth crowds need a game that anyone can understand in five seconds and s
 - Procedural Web Audio synth (zero copyrighted music)
 - Cloud9 brand palette: electric cyan `#00AEEF`, deep navy `#071324`, gold accents
 
+## Links
+
+- **Play online:** https://gentle-hui-grok.github.io/cloud9-orbit-rush/
+- **Demo video (YouTube):** https://youtu.be/RqiOmsqPG-c
+- **Source:** https://github.com/gentle-hui-grok/cloud9-orbit-rush
+
 ## Play
 
 ```bash
