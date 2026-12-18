@@ -80,7 +80,7 @@ Optional GRID-flavored seasonal skins, networked venue leaderboards, and a Rider
 ### Try it out / Demo links (fill after publish)
 - **Live demo:** `https://<github-pages-or-static-host>/`  *(or itch.io static)*
 - **GitHub repo:** `https://github.com/<user>/cloud9-orbit-rush`  *(public + MIT license visible)*
-- **Demo video (YouTube, < 3 min):** `https://youtu.be/________`
+- **Demo video (YouTube, < 3 min):** https://youtu.be/RqiOmsqPG-c
 - **AI workflow story URL:** repo file `AI_SHOWCASE.md` (raw or GitHub blob URL)
 
 ### Testing instructions for judges
