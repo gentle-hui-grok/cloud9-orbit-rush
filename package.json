@@ -1,0 +1,36 @@
+{
+  "name": "cloud9-orbit-rush",
+  "version": "1.0.0",
+  "description": "Cloud9: Orbit Rush — booth-ready neon arcade mini-game for Cloud9 x JetBrains Sky's The Limit Hackathon 2026 (Category 3)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "screenshots": "node scripts/capture-screenshots.mjs"
+  },
+  "keywords": [
+    "cloud9",
+    "esports",
+    "arcade",
+    "booth",
+    "jetbrains",
+    "hackathon"
+  ],
+  "author": "Gentle Hui",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8",
+    "jsdom": "^25.0.1",
+    "playwright": "^1.49.1",
+    "@types/node": "^22.10.2"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true,
+    "esbuild@0.21.5": true
+  }
+}

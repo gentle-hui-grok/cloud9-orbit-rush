@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme-color" content="#071324" />
+    <meta name="description" content="Cloud9: Orbit Rush — booth-ready neon arcade mini-game. Defend the beacon. Climb the sky. Own the leaderboard." />
+    <title>Cloud9: Orbit Rush</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --c9-cyan: #00aeef;
+        --c9-navy: #071324;
+        --c9-deep: #030912;
+        --c9-gold: #f5c542;
+        --c9-white: #f4f8ff;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body {
+        width: 100%; height: 100%;
+        background: radial-gradient(ellipse at 50% 20%, #0c1e38 0%, var(--c9-deep) 55%, #000 100%);
+        color: var(--c9-white);
+        font-family: "Rajdhani", system-ui, sans-serif;
+        overflow: hidden;
+        touch-action: none;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      #app {
+        width: 100%; height: 100%;
+        display: grid; place-items: center;
+        position: relative;
+      }
+      #game-wrap {
+        position: relative;
+        width: min(100vw, calc(100vh * 16 / 9));
+        height: min(100vh, calc(100vw * 9 / 16));
+        max-width: 1920px;
+        box-shadow: 0 0 80px rgba(0, 174, 239, 0.18), 0 0 0 1px rgba(0, 174, 239, 0.25);
+        border-radius: 8px;
+        overflow: hidden;
+        background: #030912;
+      }
+      canvas#game {
+        display: block; width: 100%; height: 100%;
+        background: #030912;
+        cursor: crosshair;
+      }
+      .hud-font { font-family: "Orbitron", sans-serif; }
+      #boot {
+        position: absolute; inset: 0;
+        display: grid; place-items: center;
+        background: #030912;
+        z-index: 5;
+        transition: opacity 0.4s ease;
+      }
+      #boot.hidden { opacity: 0; pointer-events: none; }
+      #boot .logo {
+        font-family: "Orbitron", sans-serif;
+        font-weight: 800;
+        letter-spacing: 0.18em;
+        font-size: clamp(1.2rem, 3vw, 2rem);
+        color: var(--c9-cyan);
+        text-shadow: 0 0 24px rgba(0, 174, 239, 0.8);
+        animation: pulse 1.6s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.7; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.03); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-wrap">
+        <div id="boot"><div class="logo">CLOUD9 · ORBIT RUSH</div></div>
+        <canvas id="game" width="1920" height="1080"></canvas>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
